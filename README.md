@@ -40,7 +40,7 @@ Senior engineering leader with 18+ years shipping production web applications at
 - Managed **30+ repository ecosystem** (web, mobile/Flutter, admin tools, cloud infrastructure)
 - **Impact:** Measurable increases in engagement, decreased bounce rates, improved SEO rankings
 
-### Founder & Lead Developer | TrailBlaze Creative | Feb 2022 – Present
+### Lead Developer (Contract) | TrailBlaze Creative | Feb 2022 – Present
 *Web agency serving mission-driven organizations, nonprofits, and community businesses*
 
 - **Eradicate Hate Global Summit** — Built membership management and participant directory systems for internationally recognized anti-hate organization

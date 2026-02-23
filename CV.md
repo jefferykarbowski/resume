@@ -16,7 +16,7 @@ I am a seasoned engineering leader with over 18 years of hands-on experience bui
 
 What differentiates me is the combination of deep technical expertise with a genuine passion for purpose-driven work. Through my agency, TrailBlaze Creative, I've chosen to serve organizations like the Eradicate Hate Global Summit, the University of Pittsburgh's gun violence education initiatives, and community-focused nonprofits. I believe technology should amplify human potential and serve the greater good.
 
-I am currently seeking a senior engineering or technical leadership role at a mission-driven organization — ideally a nonprofit, social enterprise, or purpose-driven company — where my skills can drive meaningful impact.
+I am currently seeking a senior engineering or technical leadership role at a mission-driven organization - ideally a nonprofit, social enterprise, or purpose-driven company - where my skills can drive meaningful impact.
 
 ---
 
@@ -46,8 +46,8 @@ I am currently seeking a senior engineering or technical leadership role at a mi
 
 ## Professional Experience
 
-### Lead Front-End Developer — Solace Lifesciences, Inc.
-*January 2023 – Present | Remote*
+### Lead Front-End Developer - Solace Lifesciences, Inc.
+*January 2023 - Present | Remote*
 
 Solace Lifesciences is the company behind NuCalm, a patented, clinically-proven neuroscience technology platform for brain and body wellness, trusted by the US Military, FBI, elite athletes, and healthcare professionals worldwide.
 
@@ -55,7 +55,7 @@ Solace Lifesciences is the company behind NuCalm, a patented, clinically-proven 
 
 **Key Achievements:**
 - Architected and built the entire NuCalm website using Astro.js with React islands, server-side rendering, and Cloudflare Workers edge deployment
-- Designed and implemented A/B testing infrastructure using Cloudflare Workers + Statsig + PostHog — enabling data-driven conversion optimization on a static site architecture
+- Designed and implemented A/B testing infrastructure using Cloudflare Workers + Statsig + PostHog - enabling data-driven conversion optimization on a static site architecture
 - Integrated InnerVoice/Healfie voice biomarker assessment API, connecting the web platform to AI-powered wellness analysis
 - Built and maintained Firebase cloud functions for authentication, subscription management, DRM integration, and third-party API orchestration
 - Led the migration from CloudCannon to Cloudflare Workers, modernizing the deployment pipeline
@@ -66,8 +66,8 @@ Solace Lifesciences is the company behind NuCalm, a patented, clinically-proven 
 
 ---
 
-### Founder & Lead Web Developer — TrailBlaze Creative
-*February 2022 – Present | Midland, MI*
+### Lead Web Developer (Contract) — TrailBlaze Creative
+*February 2022 - Present | Midland, MI*
 
 Founded and operate a web development agency with a focus on serving mission-driven organizations, nonprofits, and community-oriented small businesses.
 
@@ -78,7 +78,7 @@ Founded and operate a web development agency with a focus on serving mission-dri
 - Built event management infrastructure supporting a globally-recognized anti-hate organization
 - Created custom plugins for network membership, participant tracking, and event calendaring
 
-**University of Pittsburgh — Gun Violence Education**
+**University of Pittsburgh - Gun Violence Education**
 - Built specialized website with custom taxonomy inheritance system for educational content classification
 - Developed REST API endpoints for dynamic content delivery
 - Implemented accessibility-compliant design meeting university standards
@@ -99,8 +99,8 @@ Founded and operate a web development agency with a focus on serving mission-dri
 
 ---
 
-### Senior Front-End Developer — ApisProductions
-*2018 – 2023 | Remote*
+### Senior Front-End Developer - ApisProductions
+*2018 - 2023 | Remote*
 
 Led application development for insurance industry clients, building enterprise-grade platforms.
 
@@ -127,8 +127,8 @@ Led application development for insurance industry clients, building enterprise-
 
 ---
 
-### Senior Web Developer — AltaCreative, LLC
-*January 2014 – December 2018 | Remote*
+### Senior Web Developer - AltaCreative, LLC
+*January 2014 - December 2018 | Remote*
 
 - Sole developer for dozens of custom WordPress sites serving high-profile financial advisors
 - Clients: Botkin Family Wealth Management, Avier Wealth Advisors, Lion Street
@@ -136,8 +136,8 @@ Led application development for insurance industry clients, building enterprise-
 
 ---
 
-### Senior Front-End Web Developer — Interact RV
-*January 2007 – December 2017 | Remote*
+### Senior Front-End Web Developer - Interact RV
+*January 2007 - December 2017 | Remote*
 
 - Managed and developed 200+ custom RV dealership websites, sister sites, and blogs
 - Clients: InteractRV.com, UsedRVsForSale.com, General RV, Explore USA, Campers Inn
@@ -147,7 +147,7 @@ Led application development for insurance industry clients, building enterprise-
 ---
 
 ### Freelance Developer, Designer & Consultant
-*January 2006 – Present | Midland, MI*
+*January 2006 - Present | Midland, MI*
 
 20 years of continuous freelance work alongside full-time positions. Select clients include Vegancuts.com, Vicious Fun, and Serenity Saginaw.
 
@@ -181,9 +181,9 @@ Led application development for insurance industry clients, building enterprise-
 
 ## Professional Philosophy
 
-I believe the best technology is invisible — it gets out of the way and lets people accomplish what matters to them. Throughout my career, I've focused on building systems that are performant, accessible, maintainable, and purposeful. Whether I'm optimizing page load times for a wellness platform or building membership tools for an anti-hate organization, the goal is always the same: use technology to make someone's life better.
+I believe the best technology is invisible - it gets out of the way and lets people accomplish what matters to them. Throughout my career, I've focused on building systems that are performant, accessible, maintainable, and purposeful. Whether I'm optimizing page load times for a wellness platform or building membership tools for an anti-hate organization, the goal is always the same: use technology to make someone's life better.
 
-I'm particularly drawn to organizations that operate at the intersection of technology and social good. My ideal role combines technical depth with strategic impact — where I can both write code and shape the direction of how technology serves the mission.
+I'm particularly drawn to organizations that operate at the intersection of technology and social good. My ideal role combines technical depth with strategic impact - where I can both write code and shape the direction of how technology serves the mission.
 
 ---
 
